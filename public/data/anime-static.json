@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-29T01:51:53Z",
-  "total": 334,
+  "updated": "2026-11-29T11:21:03Z",
+  "total": 335,
   "source": "anilist",
   "categories": {
-    "airing": 138,
+    "airing": 139,
     "top": 52,
     "popular": 50,
     "upcoming": 58,
@@ -418,7 +418,7 @@
         "Fuji TV",
         "Dentsu"
       ],
-      "members": 60969,
+      "members": 61523,
       "rank": null,
       "start_date": "2026-10-09T00:00:00+00:00",
       "end_date": "",
@@ -540,7 +540,7 @@
         "Shouchiku",
         "Kodansha"
       ],
-      "members": 56816,
+      "members": 57115,
       "rank": null,
       "start_date": "2026-10-07T00:00:00+00:00",
       "end_date": "2026-12-23T00:00:00+00:00",
@@ -869,7 +869,7 @@
         "Arvo Animation",
         "Crunchyroll"
       ],
-      "members": 37628,
+      "members": 37729,
       "rank": null,
       "start_date": "2026-10-08T00:00:00+00:00",
       "end_date": "",
@@ -990,7 +990,7 @@
         "KADOKAWA",
         "Futabasha"
       ],
-      "members": 36213,
+      "members": 36379,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "",
@@ -1020,7 +1020,7 @@
         "Mainichi Broadcasting System",
         "SANKYO"
       ],
-      "members": 34244,
+      "members": 34432,
       "rank": null,
       "start_date": "2026-10-06T00:00:00+00:00",
       "end_date": "",
@@ -1050,7 +1050,7 @@
         "Toei Animation",
         "Shueisha"
       ],
-      "members": 33517,
+      "members": 33589,
       "rank": null,
       "start_date": "2026-10-11T00:00:00+00:00",
       "end_date": "",
@@ -1082,7 +1082,7 @@
         "AtoriE",
         "Nyan Pollution-ω-"
       ],
-      "members": 32840,
+      "members": 32969,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "2026-12-21T00:00:00+00:00",
@@ -1179,7 +1179,7 @@
         "ENGI",
         "Sammy"
       ],
-      "members": 27911,
+      "members": 27967,
       "rank": null,
       "start_date": "2026-10-07T00:00:00+00:00",
       "end_date": "2026-12-30T00:00:00+00:00",
@@ -1241,7 +1241,7 @@
         "NBCUniversal Entertainment Japan",
         "Hakuhodo DY Music & Pictures"
       ],
-      "members": 26427,
+      "members": 26530,
       "rank": null,
       "start_date": "2026-10-11T00:00:00+00:00",
       "end_date": "",
@@ -1272,7 +1272,7 @@
         "Shueisha",
         "REMOW"
       ],
-      "members": 25690,
+      "members": 25717,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "",
@@ -1302,7 +1302,7 @@
         "Shouchiku",
         "Good Smile Company"
       ],
-      "members": 25646,
+      "members": 25716,
       "rank": null,
       "start_date": "2026-10-06T00:00:00+00:00",
       "end_date": "2026-12-22T00:00:00+00:00",
@@ -1335,7 +1335,7 @@
         "Hakuhodo DY Music & Pictures",
         "INCS toenter"
       ],
-      "members": 25435,
+      "members": 25498,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "2026-12-21T00:00:00+00:00",
@@ -1366,7 +1366,7 @@
         "TBS",
         "SAND B"
       ],
-      "members": 25208,
+      "members": 25291,
       "rank": null,
       "start_date": "2026-10-09T00:00:00+00:00",
       "end_date": "",
@@ -1397,7 +1397,7 @@
         "Aisle",
         "Yomiuri TV Enterprise"
       ],
-      "members": 24932,
+      "members": 25040,
       "rank": null,
       "start_date": "2026-10-07T00:00:00+00:00",
       "end_date": "",
@@ -1549,7 +1549,7 @@
         "100studio",
         "Dentsu"
       ],
-      "members": 19459,
+      "members": 19651,
       "rank": null,
       "start_date": "2026-10-10T00:00:00+00:00",
       "end_date": "",
@@ -1608,10 +1608,40 @@
       "studios": [
         "J.C.STAFF"
       ],
-      "members": 18618,
+      "members": 18733,
       "rank": null,
       "start_date": "2026-10-09T00:00:00+00:00",
       "end_date": "2026-12-18T00:00:00+00:00",
+      "categories": [
+        "airing"
+      ]
+    },
+    {
+      "id": "198727",
+      "title": "Chitose Is in the Ramune Bottle 2nd Cour",
+      "title_japanese": "千歳くんはラムネ瓶のなか 2クール",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
+      "score": 7.8,
+      "episodes": 11,
+      "status": "current",
+      "synopsis": "The second part of Chitose-kun wa Ramune Bin no Naka.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "year": 2026,
+      "slug": "chitose-is-in-the-ramune-bottle-2nd-cour",
+      "type": "TV",
+      "rating": "",
+      "studios": [
+        "feel.",
+        "KADOKAWA",
+        "Good Smile Company"
+      ],
+      "members": 18016,
+      "rank": null,
+      "start_date": "2026-10-13T00:00:00+00:00",
+      "end_date": "2026-12-22T00:00:00+00:00",
       "categories": [
         "airing"
       ]
@@ -1642,36 +1672,6 @@
       "rank": null,
       "start_date": "2026-08-14T00:00:00+00:00",
       "end_date": "",
-      "categories": [
-        "airing"
-      ]
-    },
-    {
-      "id": "198727",
-      "title": "Chitose Is in the Ramune Bottle 2nd Cour",
-      "title_japanese": "千歳くんはラムネ瓶のなか 2クール",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
-      "score": 7.8,
-      "episodes": 11,
-      "status": "current",
-      "synopsis": "The second part of Chitose-kun wa Ramune Bin no Naka.",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "year": 2026,
-      "slug": "chitose-is-in-the-ramune-bottle-2nd-cour",
-      "type": "TV",
-      "rating": "",
-      "studios": [
-        "feel.",
-        "KADOKAWA",
-        "Good Smile Company"
-      ],
-      "members": 17967,
-      "rank": null,
-      "start_date": "2026-10-13T00:00:00+00:00",
-      "end_date": "2026-12-22T00:00:00+00:00",
       "categories": [
         "airing"
       ]
@@ -1729,7 +1729,7 @@
         "SILVER LINK.",
         "GREE Entertainment"
       ],
-      "members": 17183,
+      "members": 17227,
       "rank": null,
       "start_date": "2026-10-07T00:00:00+00:00",
       "end_date": "2026-12-23T00:00:00+00:00",
@@ -1790,7 +1790,7 @@
         "WWWave",
         "Quad"
       ],
-      "members": 15326,
+      "members": 15351,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "2026-12-21T00:00:00+00:00",
@@ -1851,7 +1851,7 @@
         "Warner Bros. Japan",
         "Production I.G"
       ],
-      "members": 13643,
+      "members": 13800,
       "rank": null,
       "start_date": "2026-11-06T00:00:00+00:00",
       "end_date": "",
@@ -1883,7 +1883,7 @@
         "TMS Entertainment",
         "Kodansha"
       ],
-      "members": 12982,
+      "members": 13008,
       "rank": null,
       "start_date": "2026-10-07T00:00:00+00:00",
       "end_date": "",
@@ -2006,7 +2006,7 @@
         "NBCUniversal Entertainment Japan",
         "Mainichi Broadcasting System"
       ],
-      "members": 11442,
+      "members": 11468,
       "rank": null,
       "start_date": "2026-10-11T00:00:00+00:00",
       "end_date": "",
@@ -2130,7 +2130,7 @@
         "Suiseisha",
         "Studio Houkiboshi"
       ],
-      "members": 8526,
+      "members": 8547,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "",
@@ -2160,7 +2160,7 @@
         "Good Smile Company",
         "Dentsu"
       ],
-      "members": 8160,
+      "members": 8174,
       "rank": null,
       "start_date": "2026-10-06T00:00:00+00:00",
       "end_date": "2026-12-22T00:00:00+00:00",
@@ -2173,7 +2173,7 @@
       "title": "MAGICAL GIRL RAISING PROJECT restart",
       "title_japanese": "魔法少女育成計画 restart",
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png",
-      "score": 6.1,
+      "score": 6.2,
       "episodes": 0,
       "status": "current",
       "synopsis": "Some magical girls fight. Others do not. Chosen by the mysterious Land of Magic, which exists unbeknownst to the rest of the world, magical girls are each granted a unique power. Pechka, whose magic makes food delicious, is forced to take part in a mysterious virtual game together with 16 unfamiliar magical girls, each with her own distinctive personality. It was supposed to be a safe training exercise designed to improve their magical abilities. But instead, it marks the beginning of a carefull",
@@ -2192,7 +2192,7 @@
         "Odd Entertainment",
         "SynergySP"
       ],
-      "members": 8080,
+      "members": 8087,
       "rank": null,
       "start_date": "2026-10-06T00:00:00+00:00",
       "end_date": "",
@@ -2223,7 +2223,7 @@
         "Studio Palette",
         "NHK Enterprises"
       ],
-      "members": 7718,
+      "members": 7798,
       "rank": null,
       "start_date": "2026-10-10T00:00:00+00:00",
       "end_date": "",
@@ -2254,7 +2254,7 @@
         "Rakuten",
         "NBCUniversal Entertainment Japan"
       ],
-      "members": 6690,
+      "members": 6704,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "",
@@ -2375,7 +2375,7 @@
         "DMM.com",
         "TV Tokyo"
       ],
-      "members": 5063,
+      "members": 5074,
       "rank": null,
       "start_date": "2026-10-11T00:00:00+00:00",
       "end_date": "",
@@ -2404,7 +2404,7 @@
         "East Fish Studio",
         "Takara Tomy"
       ],
-      "members": 4615,
+      "members": 4625,
       "rank": null,
       "start_date": "2026-10-09T00:00:00+00:00",
       "end_date": "2026-12-25T00:00:00+00:00",
@@ -2433,7 +2433,7 @@
         "Actas",
         "Bandai Namco Filmworks"
       ],
-      "members": 4279,
+      "members": 4285,
       "rank": null,
       "start_date": "2026-10-08T00:00:00+00:00",
       "end_date": "2026-12-24T00:00:00+00:00",
@@ -2493,7 +2493,7 @@
         "Good Smile Company",
         "Kayac Animation"
       ],
-      "members": 3726,
+      "members": 3742,
       "rank": null,
       "start_date": "2026-10-08T00:00:00+00:00",
       "end_date": "2026-12-29T00:00:00+00:00",
@@ -2523,7 +2523,7 @@
         "Fuji TV",
         "LIONA"
       ],
-      "members": 3651,
+      "members": 3664,
       "rank": null,
       "start_date": "2026-10-14T00:00:00+00:00",
       "end_date": "",
@@ -2641,7 +2641,7 @@
         "Bandai Namco Pictures",
         "Bandai"
       ],
-      "members": 2130,
+      "members": 2137,
       "rank": null,
       "start_date": "2026-10-06T00:00:00+00:00",
       "end_date": "",
@@ -2959,7 +2959,7 @@
       "studios": [
         "Toho"
       ],
-      "members": 616,
+      "members": 621,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "",
@@ -3021,7 +3021,7 @@
         "WWWave",
         "Frontier Works"
       ],
-      "members": 464,
+      "members": 468,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "",
@@ -3049,7 +3049,7 @@
       "studios": [
         "NOKID"
       ],
-      "members": 437,
+      "members": 442,
       "rank": null,
       "start_date": "2026-10-12T00:00:00+00:00",
       "end_date": "",
@@ -3107,7 +3107,7 @@
       "studios": [
         "WWWave"
       ],
-      "members": 402,
+      "members": 405,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "2026-12-21T00:00:00+00:00",
@@ -3260,6 +3260,35 @@
       ]
     },
     {
+      "id": "206215",
+      "title": "Wu Dong Qiankun 7",
+      "title_japanese": "武动乾坤 第7季",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206215-bmriRWFtSSo0.jpg",
+      "score": null,
+      "episodes": 24,
+      "status": "current",
+      "synopsis": "The seventh season of Wu Dong Qiankun.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "year": 2026,
+      "slug": "wu-dong-qiankun-7",
+      "type": "ONA",
+      "rating": "",
+      "studios": [
+        "Motion Magic"
+      ],
+      "members": 292,
+      "rank": null,
+      "start_date": "2026-11-29T00:00:00+00:00",
+      "end_date": "",
+      "categories": [
+        "airing"
+      ]
+    },
+    {
       "id": "168085",
       "title": "White Cat Legend 3",
       "title_japanese": "大理寺日志 第3季",
@@ -3281,7 +3310,7 @@
         "Tencent Penguin Pictures",
         "Nice Boat Animation"
       ],
-      "members": 287,
+      "members": 291,
       "rank": null,
       "start_date": "2026-10-15T00:00:00+00:00",
       "end_date": "",
@@ -3372,7 +3401,7 @@
         "bilibili",
         "HMCH"
       ],
-      "members": 253,
+      "members": 256,
       "rank": null,
       "start_date": "2026-10-30T00:00:00+00:00",
       "end_date": "",
@@ -3486,7 +3515,7 @@
         "Fanworks",
         "Fuji TV"
       ],
-      "members": 166,
+      "members": 167,
       "rank": null,
       "start_date": "2026-10-05T00:00:00+00:00",
       "end_date": "",
@@ -3658,7 +3687,7 @@
         "Sparkly Key Animation",
         "bilibili"
       ],
-      "members": 93,
+      "members": 98,
       "rank": null,
       "start_date": "2026-10-18T00:00:00+00:00",
       "end_date": "",
@@ -3854,7 +3883,7 @@
       "type": "TV",
       "rating": "",
       "studios": [],
-      "members": 56,
+      "members": 57,
       "rank": null,
       "start_date": "2026-10-21T00:00:00+00:00",
       "end_date": "",
@@ -4405,7 +4434,7 @@
         "MADHOUSE",
         "Shogakukan"
       ],
-      "members": 503032,
+      "members": 503331,
       "rank": null,
       "start_date": "2023-09-29T00:00:00+00:00",
       "end_date": "2024-03-22T00:00:00+00:00",
@@ -4564,7 +4593,7 @@
         "OLM",
         "TOHO animation STUDIO"
       ],
-      "members": 348526,
+      "members": 348824,
       "rank": null,
       "start_date": "2023-10-22T00:00:00+00:00",
       "end_date": "2024-03-24T00:00:00+00:00",
@@ -4596,7 +4625,7 @@
         "Shueisha",
         "A-1 Pictures"
       ],
-      "members": 300262,
+      "members": 300378,
       "rank": null,
       "start_date": "2022-04-09T00:00:00+00:00",
       "end_date": "2022-06-25T00:00:00+00:00",
@@ -4627,7 +4656,7 @@
         "MAPPA",
         "Dentsu"
       ],
-      "members": 285851,
+      "members": 286010,
       "rank": null,
       "start_date": "2023-01-10T00:00:00+00:00",
       "end_date": "2023-06-20T00:00:00+00:00",
@@ -4660,7 +4689,7 @@
         "Warner Bros. Japan",
         "KLOCKWORX"
       ],
-      "members": 272851,
+      "members": 272969,
       "rank": null,
       "start_date": "2022-10-06T00:00:00+00:00",
       "end_date": "2022-12-22T00:00:00+00:00",
@@ -4693,7 +4722,7 @@
         "Pony Canyon",
         "Kodansha"
       ],
-      "members": 259898,
+      "members": 260040,
       "rank": null,
       "start_date": "2023-03-04T00:00:00+00:00",
       "end_date": "2023-03-04T00:00:00+00:00",
@@ -4726,7 +4755,7 @@
         "Shueisha",
         "Toho"
       ],
-      "members": 257124,
+      "members": 257367,
       "rank": null,
       "start_date": "2025-09-19T00:00:00+00:00",
       "end_date": "2025-09-19T00:00:00+00:00",
@@ -4758,7 +4787,7 @@
         "MADHOUSE",
         "Shogakukan"
       ],
-      "members": 239450,
+      "members": 239628,
       "rank": null,
       "start_date": "2026-01-16T00:00:00+00:00",
       "end_date": "2026-03-27T00:00:00+00:00",
@@ -4820,7 +4849,7 @@
         "TOHO animation STUDIO",
         "OLM"
       ],
-      "members": 220602,
+      "members": 220813,
       "rank": null,
       "start_date": "2025-01-10T00:00:00+00:00",
       "end_date": "2025-07-04T00:00:00+00:00",
@@ -4851,7 +4880,7 @@
         "Shueisha",
         "TV Tokyo"
       ],
-      "members": 216798,
+      "members": 216937,
       "rank": null,
       "start_date": "2022-10-11T00:00:00+00:00",
       "end_date": "2022-12-27T00:00:00+00:00",
@@ -4916,7 +4945,7 @@
         "TMS Music",
         "Funimation"
       ],
-      "members": 180510,
+      "members": 180569,
       "rank": null,
       "start_date": "2021-04-06T00:00:00+00:00",
       "end_date": "2021-06-29T00:00:00+00:00",
@@ -4982,7 +5011,7 @@
         "Pony Canyon",
         "Kodansha"
       ],
-      "members": 173793,
+      "members": 173878,
       "rank": null,
       "start_date": "2023-11-05T00:00:00+00:00",
       "end_date": "2023-11-05T00:00:00+00:00",
@@ -5015,7 +5044,7 @@
         "WHITE FOX",
         "Hakuhodo DY Music & Pictures"
       ],
-      "members": 159879,
+      "members": 160066,
       "rank": null,
       "start_date": "2026-04-08T00:00:00+00:00",
       "end_date": "2026-09-30T00:00:00+00:00",
@@ -5141,7 +5170,7 @@
         "bones film",
         "Yomiuri TV"
       ],
-      "members": 142495,
+      "members": 142636,
       "rank": null,
       "start_date": "2025-10-04T00:00:00+00:00",
       "end_date": "2025-12-13T00:00:00+00:00",
@@ -5266,7 +5295,7 @@
         "TV Tokyo",
         "Shueisha"
       ],
-      "members": 115032,
+      "members": 115451,
       "rank": null,
       "start_date": "2026-10-03T00:00:00+00:00",
       "end_date": "",
@@ -5329,7 +5358,7 @@
         "Shueisha",
         "TV Tokyo"
       ],
-      "members": 103037,
+      "members": 103162,
       "rank": null,
       "start_date": "2026-07-25T00:00:00+00:00",
       "end_date": "2026-10-27T00:00:00+00:00",
@@ -5361,7 +5390,7 @@
         "Warner Bros. Japan",
         "david production"
       ],
-      "members": 88028,
+      "members": 88132,
       "rank": null,
       "start_date": "2026-03-19T00:00:00+00:00",
       "end_date": "2026-03-19T00:00:00+00:00",
@@ -5483,7 +5512,7 @@
       "studios": [
         "Toei Animation"
       ],
-      "members": 60976,
+      "members": 61016,
       "rank": null,
       "start_date": "2024-10-20T00:00:00+00:00",
       "end_date": "2024-10-20T00:00:00+00:00",
@@ -5607,7 +5636,7 @@
         "Pony Canyon",
         "ABC Animation"
       ],
-      "members": 54489,
+      "members": 54542,
       "rank": null,
       "start_date": "2026-01-04T00:00:00+00:00",
       "end_date": "2026-03-29T00:00:00+00:00",
@@ -5702,7 +5731,7 @@
         "Studio Tumble",
         "Flint Sugar"
       ],
-      "members": 21796,
+      "members": 21886,
       "rank": null,
       "start_date": "2026-08-02T00:00:00+00:00",
       "end_date": "2026-08-30T00:00:00+00:00",
@@ -5764,7 +5793,7 @@
         "Warner Bros. Japan",
         "Bandai Namco Pictures"
       ],
-      "members": 7365,
+      "members": 7379,
       "rank": null,
       "start_date": "2026-02-13T00:00:00+00:00",
       "end_date": "2026-02-13T00:00:00+00:00",
@@ -6211,7 +6240,7 @@
         "MAPPA",
         "Shueisha"
       ],
-      "members": 657192,
+      "members": 657532,
       "rank": null,
       "start_date": "2022-10-12T00:00:00+00:00",
       "end_date": "2022-12-28T00:00:00+00:00",
@@ -6599,7 +6628,7 @@
         "WIT STUDIO",
         "Toho"
       ],
-      "members": 586628,
+      "members": 586850,
       "rank": null,
       "start_date": "2022-04-09T00:00:00+00:00",
       "end_date": "2022-06-25T00:00:00+00:00",
@@ -6723,7 +6752,7 @@
         "Aniplex",
         "Mainichi Broadcasting System"
       ],
-      "members": 559273,
+      "members": 559516,
       "rank": null,
       "start_date": "2021-01-10T00:00:00+00:00",
       "end_date": "2021-04-04T00:00:00+00:00",
@@ -7176,7 +7205,7 @@
       "studios": [
         "Science SARU"
       ],
-      "members": 57053,
+      "members": 57151,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7206,7 +7235,7 @@
         "KADOKAWA",
         "Doga Kobo"
       ],
-      "members": 53169,
+      "members": 53224,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7236,7 +7265,7 @@
         "KADOKAWA",
         "Nexus"
       ],
-      "members": 51866,
+      "members": 51983,
       "rank": null,
       "start_date": "2027-05-01T00:00:00+00:00",
       "end_date": "2027-05-01T00:00:00+00:00",
@@ -7266,7 +7295,7 @@
         "Toho",
         "MADHOUSE"
       ],
-      "members": 50286,
+      "members": 50359,
       "rank": null,
       "start_date": "2027-10-01T00:00:00+00:00",
       "end_date": "",
@@ -7296,7 +7325,7 @@
         "KADOKAWA",
         "TRIGGER"
       ],
-      "members": 48442,
+      "members": 48483,
       "rank": null,
       "start_date": "2027-10-01T00:00:00+00:00",
       "end_date": "",
@@ -7327,7 +7356,7 @@
         "Shueisha",
         "A-1 Pictures"
       ],
-      "members": 45551,
+      "members": 45735,
       "rank": null,
       "start_date": "2027-01-09T00:00:00+00:00",
       "end_date": "",
@@ -7389,7 +7418,7 @@
       "studios": [
         "C2C"
       ],
-      "members": 42063,
+      "members": 42181,
       "rank": null,
       "start_date": "2027-01-10T00:00:00+00:00",
       "end_date": "",
@@ -7418,7 +7447,7 @@
         "CloverWorks",
         "Aniplex"
       ],
-      "members": 37784,
+      "members": 37944,
       "rank": null,
       "start_date": "2027-01-08T00:00:00+00:00",
       "end_date": "",
@@ -7447,7 +7476,7 @@
         "Toho",
         "TOHO animation STUDIO"
       ],
-      "members": 34233,
+      "members": 34305,
       "rank": null,
       "start_date": "2026-12-11T00:00:00+00:00",
       "end_date": "2026-12-11T00:00:00+00:00",
@@ -7478,7 +7507,7 @@
         "CyberAgent",
         "Cypic"
       ],
-      "members": 33708,
+      "members": 33765,
       "rank": null,
       "start_date": "2027-04-01T00:00:00+00:00",
       "end_date": "",
@@ -7510,7 +7539,7 @@
         "Hakuhodo DY Music & Pictures",
         "Toho"
       ],
-      "members": 32828,
+      "members": 32893,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7573,7 +7602,7 @@
         "KADOKAWA",
         "SILVER LINK."
       ],
-      "members": 31969,
+      "members": 32055,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7601,7 +7630,7 @@
       "studios": [
         "TMS Entertainment"
       ],
-      "members": 31830,
+      "members": 31948,
       "rank": null,
       "start_date": "2027-01-19T00:00:00+00:00",
       "end_date": "",
@@ -7630,7 +7659,7 @@
         "Netflix",
         "Fuji TV"
       ],
-      "members": 31770,
+      "members": 31834,
       "rank": null,
       "start_date": "2027-02-01T00:00:00+00:00",
       "end_date": "",
@@ -7660,7 +7689,7 @@
         "Aniplex",
         "Crunchyroll"
       ],
-      "members": 29363,
+      "members": 29390,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7724,7 +7753,7 @@
         "KADOKAWA",
         "ENGI"
       ],
-      "members": 24619,
+      "members": 24660,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7754,7 +7783,7 @@
       "studios": [
         "Qzil.la"
       ],
-      "members": 22485,
+      "members": 22585,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7784,7 +7813,7 @@
         "Production I.G",
         "Toho"
       ],
-      "members": 22443,
+      "members": 22459,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "2027-01-01T00:00:00+00:00",
@@ -7814,7 +7843,7 @@
         "P.A.WORKS",
         "DMM pictures"
       ],
-      "members": 21693,
+      "members": 21713,
       "rank": null,
       "start_date": "2027-04-01T00:00:00+00:00",
       "end_date": "",
@@ -7842,7 +7871,7 @@
       "type": "TV",
       "rating": "",
       "studios": [],
-      "members": 19974,
+      "members": 20022,
       "rank": null,
       "start_date": "2027-07-01T00:00:00+00:00",
       "end_date": "",
@@ -7870,7 +7899,7 @@
       "studios": [
         "CloverWorks"
       ],
-      "members": 19648,
+      "members": 19717,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "2027-01-01T00:00:00+00:00",
@@ -7899,7 +7928,7 @@
         "KADOKAWA",
         "Lerche"
       ],
-      "members": 19258,
+      "members": 19311,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7930,7 +7959,7 @@
         "J.C.STAFF",
         "Bandai Namco Filmworks"
       ],
-      "members": 19171,
+      "members": 19250,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7960,7 +7989,7 @@
         "KADOKAWA",
         "Kinema Citrus"
       ],
-      "members": 18192,
+      "members": 18208,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -7989,7 +8018,7 @@
       "studios": [
         "Passione"
       ],
-      "members": 18090,
+      "members": 18154,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -8021,7 +8050,7 @@
         "bones",
         "Bandai Namco Filmworks"
       ],
-      "members": 16408,
+      "members": 16457,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -8051,7 +8080,7 @@
         "ROLL2",
         "infinite"
       ],
-      "members": 15858,
+      "members": 15978,
       "rank": null,
       "start_date": "2027-01-09T00:00:00+00:00",
       "end_date": "",
@@ -8082,7 +8111,7 @@
         "WIT STUDIO",
         "CloverWorks"
       ],
-      "members": 15378,
+      "members": 15485,
       "rank": null,
       "start_date": "2027-01-01T00:00:00+00:00",
       "end_date": "",
@@ -8175,7 +8204,7 @@
         "Aniplex",
         "Houbunsha"
       ],
-      "members": 43698,
+      "members": 43741,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8205,7 +8234,7 @@
         "BUG FILMS",
         "Kodansha"
       ],
-      "members": 39242,
+      "members": 39295,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8237,7 +8266,7 @@
         "ufotable",
         "Shueisha"
       ],
-      "members": 37256,
+      "members": 37316,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8267,7 +8296,7 @@
       "studios": [
         "MAPPA"
       ],
-      "members": 32173,
+      "members": 32219,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8299,7 +8328,7 @@
         "KADOKAWA",
         "Shueisha"
       ],
-      "members": 31449,
+      "members": 31483,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8327,7 +8356,7 @@
       "type": "TV",
       "rating": "",
       "studios": [],
-      "members": 31128,
+      "members": 31159,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8356,7 +8385,7 @@
       "studios": [
         "bones film"
       ],
-      "members": 30046,
+      "members": 30084,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8385,7 +8414,7 @@
       "studios": [
         "MAPPA"
       ],
-      "members": 28505,
+      "members": 28557,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8414,7 +8443,7 @@
         "Aniplex",
         "A-1 Pictures"
       ],
-      "members": 26679,
+      "members": 26729,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8443,7 +8472,7 @@
         "Aniplex",
         "A-1 Pictures"
       ],
-      "members": 24361,
+      "members": 24378,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8471,7 +8500,7 @@
       "studios": [
         "GREE Entertainment"
       ],
-      "members": 24248,
+      "members": 24266,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8499,7 +8528,7 @@
       "type": "TV",
       "rating": "",
       "studios": [],
-      "members": 23717,
+      "members": 23747,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8529,7 +8558,7 @@
         "Studio KAI",
         "KADOKAWA"
       ],
-      "members": 20008,
+      "members": 20031,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8556,7 +8585,7 @@
         "Aniplex",
         "ABC Animation"
       ],
-      "members": 19556,
+      "members": 19566,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8584,7 +8613,7 @@
       "type": "Movie",
       "rating": "",
       "studios": [],
-      "members": 19246,
+      "members": 19270,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8613,7 +8642,7 @@
       "type": "TV",
       "rating": "",
       "studios": [],
-      "members": 19052,
+      "members": 19067,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8641,7 +8670,7 @@
       "studios": [
         "ufotable"
       ],
-      "members": 18651,
+      "members": 18654,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8672,7 +8701,7 @@
       "studios": [
         "KADOKAWA"
       ],
-      "members": 18269,
+      "members": 18472,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8704,7 +8733,7 @@
         "Aniplex",
         "bones film"
       ],
-      "members": 18211,
+      "members": 18215,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8734,7 +8763,7 @@
         "8-bit",
         "Kodansha"
       ],
-      "members": 17597,
+      "members": 17623,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8763,7 +8792,7 @@
       "studios": [
         "PIERROT FILMS"
       ],
-      "members": 16034,
+      "members": 16043,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8790,7 +8819,7 @@
       "type": "ONA",
       "rating": "",
       "studios": [],
-      "members": 15997,
+      "members": 16008,
       "rank": null,
       "start_date": "",
       "end_date": "",
@@ -8915,7 +8944,7 @@
         "Shueisha",
         "Toho"
       ],
-      "members": 451428,
+      "members": 451638,
       "rank": null,
       "start_date": "2021-12-24T00:00:00+00:00",
       "end_date": "2021-12-24T00:00:00+00:00",
@@ -9393,7 +9422,7 @@
         "ufotable",
         "ufotable"
       ],
-      "members": 211212,
+      "members": 211374,
       "rank": null,
       "start_date": "2025-07-18T00:00:00+00:00",
       "end_date": "2025-07-18T00:00:00+00:00",
@@ -9425,7 +9454,7 @@
         "STORY Inc.",
         "Toho"
       ],
-      "members": 208317,
+      "members": 208418,
       "rank": null,
       "start_date": "2022-11-11T00:00:00+00:00",
       "end_date": "2022-11-11T00:00:00+00:00",
@@ -10244,7 +10273,7 @@
         "Studio Durian",
         "Avex Pictures"
       ],
-      "members": 130991,
+      "members": 131071,
       "rank": null,
       "start_date": "2024-06-28T00:00:00+00:00",
       "end_date": "2024-06-28T00:00:00+00:00",
