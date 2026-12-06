@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:00:25Z",
+  "updated": "2026-12-06T22:16:52Z",
   "total": 338,
   "source": "anilist",
   "categories": {
@@ -2174,7 +2174,7 @@
       "title_japanese": "魔法少女育成計画 restart",
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png",
       "score": 6.2,
-      "episodes": 0,
+      "episodes": 12,
       "status": "current",
       "synopsis": "Some magical girls fight. Others do not. Chosen by the mysterious Land of Magic, which exists unbeknownst to the rest of the world, magical girls are each granted a unique power. Pechka, whose magic makes food delicious, is forced to take part in a mysterious virtual game together with 16 unfamiliar magical girls, each with her own distinctive personality. It was supposed to be a safe training exercise designed to improve their magical abilities. But instead, it marks the beginning of a carefull",
       "genres": [
@@ -3442,6 +3442,33 @@
       ]
     },
     {
+      "id": "213298",
+      "title": "Yuruyuru Zukan",
+      "title_japanese": "ゆるゆる図鑑",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213298-ymB1Sw0yDZ0Y.jpg",
+      "score": null,
+      "episodes": 0,
+      "status": "current",
+      "synopsis": "Gakken's hugely popular illustrated encyclopedia series, which everyone can enjoy with its laid-back four-panel comics, is finally being adapted into a TV anime!\n  \nDiscover surprising aspects and fun facts about living creatures—full of secrets that will make you say, \"Wow!\"\n  \nEnjoy this new kind of anime that makes even scary things fun and easy to watch, with its cute art style.\n  \n(Source: Official Site, translated)",
+      "genres": [],
+      "year": 2026,
+      "slug": "yuruyuru-zukan",
+      "type": "TV",
+      "rating": "",
+      "studios": [
+        "TV Tokyo",
+        "Gakken",
+        "Imagica Infos"
+      ],
+      "members": 200,
+      "rank": null,
+      "start_date": "2026-10-04T00:00:00+00:00",
+      "end_date": "",
+      "categories": [
+        "airing"
+      ]
+    },
+    {
       "id": "214855",
       "title": "Fate/Grand Order: Fujimaru Ritsuka wa Wakaranai Season 4",
       "title_japanese": "Fate/Grand Order 藤丸立香はわからない Season4",
@@ -3463,33 +3490,6 @@
       "members": 199,
       "rank": null,
       "start_date": "2026-08-07T00:00:00+00:00",
-      "end_date": "",
-      "categories": [
-        "airing"
-      ]
-    },
-    {
-      "id": "213298",
-      "title": "Yuruyuru Zukan",
-      "title_japanese": "ゆるゆる図鑑",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213298-ymB1Sw0yDZ0Y.jpg",
-      "score": null,
-      "episodes": 0,
-      "status": "current",
-      "synopsis": "Gakken's hugely popular illustrated encyclopedia series, which everyone can enjoy with its laid-back four-panel comics, is finally being adapted into a TV anime!\n  \nDiscover surprising aspects and fun facts about living creatures—full of secrets that will make you say, \"Wow!\"\n  \nEnjoy this new kind of anime that makes even scary things fun and easy to watch, with its cute art style.\n  \n(Source: Official Site, translated)",
-      "genres": [],
-      "year": 2026,
-      "slug": "yuruyuru-zukan",
-      "type": "TV",
-      "rating": "",
-      "studios": [
-        "TV Tokyo",
-        "Gakken",
-        "Imagica Infos"
-      ],
-      "members": 196,
-      "rank": null,
-      "start_date": "2026-10-04T00:00:00+00:00",
       "end_date": "",
       "categories": [
         "airing"
@@ -8179,7 +8179,7 @@
     },
     {
       "id": "219714",
-      "title": "SPY×FAMILY Season 4",
+      "title": "SPY x FAMILY Season 4",
       "title_japanese": "SPY×FAMILY Season 4",
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219714-1qmlRk0eU1tb.jpg",
       "score": null,
@@ -8193,7 +8193,7 @@
         "Supernatural"
       ],
       "year": 2027,
-      "slug": "spy×family-season-4",
+      "slug": "spy-x-family-season-4",
       "type": "TV",
       "rating": "",
       "studios": [
